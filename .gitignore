@@ -5,3 +5,4 @@ __pycache__/
 .DS_Store
 sync.sh
 AGENTS.md
+CLAUDE.md
