@@ -4,3 +4,4 @@ __pycache__/
 .env
 .DS_Store
 sync.sh
+AGENTS.md

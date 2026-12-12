@@ -1,8 +1,4 @@
-"""Smoke test: a one-node LangGraph graph that calls Claude on AWS Bedrock.
-
-Run on the LZ DA EC2 instance (Bedrock is only reachable there):
-    uv run langgraph-bedrock
-"""
+"""Smoke test: a one-node LangGraph graph that calls Claude on AWS Bedrock."""
 
 import os
 from typing import Annotated, TypedDict
