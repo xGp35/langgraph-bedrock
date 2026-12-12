@@ -1,7 +1,7 @@
 [project]
 name = "langgraph-bedrock"
 version = "0.1.0"
-description = "Learning LangGraph with Claude on AWS Bedrock"
+description = "Experimenting with LangGraph and Claude on AWS Bedrock"
 authors = [
     { name = "Girija Prasanna", email = "gprasanna@enphaseenergy.com" }
 ]
