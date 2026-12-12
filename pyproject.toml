@@ -3,7 +3,7 @@ name = "langgraph-bedrock"
 version = "0.1.0"
 description = "Experimenting with LangGraph and Claude on AWS Bedrock"
 authors = [
-    { name = "Girija Prasanna", email = "gprasanna@enphaseenergy.com" }
+    { name = "Girija Prasanna", email = "girijaprasanna1999@gmail.com" }
 ]
 requires-python = ">=3.12"
 dependencies = [
