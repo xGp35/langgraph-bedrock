@@ -1,0 +1,20 @@
+[project]
+name = "langgraph-bedrock"
+version = "0.1.0"
+description = "Learning LangGraph with Claude on AWS Bedrock"
+authors = [
+    { name = "Girija Prasanna", email = "gprasanna@enphaseenergy.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "boto3>=1.44.23",
+    "langchain-aws>=1.10.3",
+    "langgraph>=1.3.3",
+]
+
+[project.scripts]
+langgraph-bedrock = "langgraph_bedrock:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
