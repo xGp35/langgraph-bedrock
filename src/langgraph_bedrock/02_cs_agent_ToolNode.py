@@ -57,7 +57,7 @@ Otherwise, just respond normally."""
 
 
 def construct_graph():
-    g = StateGraph(State)
+    g = StateGraph(State)  # ty: ignore[invalid-argument-type]
     g.add_node("agent", agent)
     g.add_node("tools", ToolNode(TOOLS))
     g.add_edge(START, "agent")

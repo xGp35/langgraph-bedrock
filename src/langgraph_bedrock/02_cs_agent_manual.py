@@ -74,7 +74,7 @@ Otherwise, just respond normally."""
 
 # -- 3) Wire it all up in a StateGraph
 def construct_graph():
-    g = StateGraph(State)
+    g = StateGraph(State)  # ty: ignore[invalid-argument-type]
     g.add_node("assistant", call_model)
     g.add_edge(START, "assistant")  # book: g.set_entry_point("assistant")
     g.add_edge("assistant", END)

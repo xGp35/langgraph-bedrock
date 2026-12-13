@@ -21,3 +21,6 @@ dev = [
     "ipykernel>=7.4.0",
     "jupyterlab>=4.6.7",
 ]
+
+[tool.ty.environment]
+python = ".venv"
