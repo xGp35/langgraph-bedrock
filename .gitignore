@@ -6,3 +6,6 @@ __pycache__/
 sync.sh
 AGENTS.md
 CLAUDE.md
+pull.sh
+jupyter.sh
+.ipynb_checkpoints/

@@ -2,9 +2,6 @@
 name = "langgraph-bedrock"
 version = "0.1.0"
 description = "Experimenting with LangGraph and Claude on AWS Bedrock"
-authors = [
-    { name = "Girija Prasanna", email = "girijaprasanna1999@gmail.com" }
-]
 requires-python = ">=3.12"
 dependencies = [
     "boto3>=1.44.23",
@@ -18,3 +15,9 @@ langgraph-bedrock = "langgraph_bedrock:main"
 [build-system]
 requires = ["uv_build>=0.13.12,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.7",
+]
