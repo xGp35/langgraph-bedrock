@@ -1,0 +1,702 @@
+[
+  {
+    "id": "1",
+    "text": "Absolutely love this product, it exceeded every expectation!",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "2",
+    "text": "The shoes look nice but they started hurting after an hour of walking.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "3",
+    "text": "The package arrived on Tuesday as scheduled.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "4",
+    "text": "Absolutely the worst purchase I have ever made, it broke within an hour.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "5",
+    "text": "Good value for the price, I am happy with it.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "6",
+    "text": "The phone comes in black, white and blue.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "7",
+    "text": "The hotel room was filthy and the staff were rude, never staying here again.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "8",
+    "text": "The staff were friendly and the room was clean.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "9",
+    "text": "Service was slow and the pasta was a bit too salty.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "10",
+    "text": "Best meal I have had in years, every dish was perfect.",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "11",
+    "text": "Nice movie with a few genuinely funny moments.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "12",
+    "text": "A masterpiece of a film, I was moved to tears.",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "13",
+    "text": "Horrible movie, I walked out halfway through and want my money back.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "14",
+    "text": "I ordered the medium size.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "15",
+    "text": "The movie had a good cast but the plot dragged on.",
+    "true_label": "negative",
+    "predicted_label": "neutral",
+    "correct": false
+  },
+  {
+    "id": "16",
+    "text": "Battery life is shorter than advertised, which is disappointing.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "17",
+    "text": "The restaurant opens at 11 am on weekdays.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "18",
+    "text": "Incredible customer service, they went above and beyond for me.",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "19",
+    "text": "The app is easy to use and works smoothly.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "20",
+    "text": "This app crashes every single time I open it, a complete waste of money.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "21",
+    "text": "This is hands down the best laptop I have ever owned.",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "22",
+    "text": "The package arrived two days late.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "23",
+    "text": "The movie runs for about two hours.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "24",
+    "text": "Disgusting food, cold and stale, and I got sick afterward.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "25",
+    "text": "Delivery was quick and the packaging was neat.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "26",
+    "text": "The store is located next to the train station.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "27",
+    "text": "Customer support hung up on me twice, I am furious.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "28",
+    "text": "The pizza was tasty and arrived hot.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "29",
+    "text": "The coffee was lukewarm and overpriced.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "30",
+    "text": "The hotel was stunning and the staff made us feel like royalty.",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "31",
+    "text": "Comfortable shoes, I can wear them all day.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "32",
+    "text": "Life-changing course, I landed a new job thanks to it!",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "33",
+    "text": "Terrible quality, the fabric tore the first time I washed it.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "34",
+    "text": "I used the product for a week.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "35",
+    "text": "I expected more features for this price.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "36",
+    "text": "The instructions were confusing and assembly took far too long.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "37",
+    "text": "The software update was released yesterday.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "38",
+    "text": "Flawless experience from ordering to delivery, highly recommend!",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "39",
+    "text": "The battery lasts longer than my old phone.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "40",
+    "text": "The flight was delayed nine hours and they lost my luggage, a total nightmare.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "41",
+    "text": "I am obsessed with this jacket, it is perfect in every way.",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "42",
+    "text": "The room was smaller than it looked in the photos.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "43",
+    "text": "The hotel offers both single and double rooms.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "44",
+    "text": "I regret ever signing up for this service, it is a scam.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "45",
+    "text": "Helpful customer service resolved my issue quickly.",
+    "true_label": "positive",
+    "predicted_label": "very_positive",
+    "correct": false
+  },
+  {
+    "id": "46",
+    "text": "The book has twelve chapters.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "47",
+    "text": "The worst concert of my life, the sound was unbearable.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "48",
+    "text": "The course explained the basics clearly.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "49",
+    "text": "Not very comfortable, the cushions flatten quickly.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "50",
+    "text": "The concert was magical, easily the best night of my year.",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "51",
+    "text": "Pleasant stay, would book again.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "52",
+    "text": "Outstanding quality, worth every single penny.",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "53",
+    "text": "Never buying from this brand again, the product arrived smashed and they refused a refund.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "54",
+    "text": "The meeting has been moved to Thursday afternoon.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "55",
+    "text": "The update made the interface harder to navigate.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "56",
+    "text": "The waiter forgot our drinks and we had to ask again.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "57",
+    "text": "The laptop weighs around 1.5 kilograms.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "58",
+    "text": "This app has completely transformed how I organize my day, brilliant!",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "59",
+    "text": "The keyboard feels solid and responsive.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "60",
+    "text": "This laptop overheats constantly and the battery died in a month, absolute junk.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "61",
+    "text": "Wonderful book, I could not put it down and want to read it again.",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "62",
+    "text": "Sound quality is muddy at higher volumes.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "63",
+    "text": "The bus route was changed last month.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "64",
+    "text": "The delivery driver threw my package over the fence and it was ruined.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "65",
+    "text": "A nice little cafe with good coffee.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "66",
+    "text": "It is an average blender that does what it says.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "67",
+    "text": "An insult to readers, this book is boring, badly written and full of errors.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "68",
+    "text": "The new update fixed most of the bugs.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "69",
+    "text": "The course content felt outdated and repetitive.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "70",
+    "text": "Phenomenal headphones, the sound is crystal clear and rich.",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "71",
+    "text": "Setup was simple and took only a few minutes.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "72",
+    "text": "Our honeymoon trip was pure perfection, thank you so much!",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "73",
+    "text": "The gym is dirty, overcrowded and half the machines are broken, avoid at all costs.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "74",
+    "text": "The jacket is made of polyester.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "75",
+    "text": "Shipping costs were higher than I expected.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "76",
+    "text": "The paint started peeling after a few months.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "77",
+    "text": "The flight had one stopover in Dubai.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "78",
+    "text": "The best haircut I have ever had, I feel amazing.",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "79",
+    "text": "The jacket keeps me warm on cold mornings.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "80",
+    "text": "My car came back from the repair shop in worse shape than before, unacceptable.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "81",
+    "text": "Ten out of ten, this game is a joy from start to finish.",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "82",
+    "text": "The show lost its charm in the second season.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "83",
+    "text": "The app is available on Android and iOS.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "84",
+    "text": "The game is unplayable, full of bugs and greedy microtransactions.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "85",
+    "text": "Enjoyable read with interesting characters.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "86",
+    "text": "I received the invoice by email.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "87",
+    "text": "Worst haircut ever, I had to hide under a hat for weeks.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "88",
+    "text": "The tour guide was knowledgeable and friendly.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "89",
+    "text": "Checkout took forever because only one register was open.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "90",
+    "text": "Superb coffee and a beautiful atmosphere, my new favorite spot!",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "91",
+    "text": "Fair prices and a decent selection.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "92",
+    "text": "I cannot recommend this mechanic enough, honest, fast and brilliant.",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "93",
+    "text": "The landlord ignored the leak for months and mold took over the apartment.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  },
+  {
+    "id": "94",
+    "text": "The museum is closed on Mondays.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "95",
+    "text": "The charger cable feels flimsy.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "96",
+    "text": "I was a little let down by the ending of the novel.",
+    "true_label": "negative",
+    "predicted_label": "negative",
+    "correct": true
+  },
+  {
+    "id": "97",
+    "text": "The headphones come with a carrying case and a USB-C cable.",
+    "true_label": "neutral",
+    "predicted_label": "neutral",
+    "correct": true
+  },
+  {
+    "id": "98",
+    "text": "Exceptional teacher, my daughter now loves maths.",
+    "true_label": "very_positive",
+    "predicted_label": "very_positive",
+    "correct": true
+  },
+  {
+    "id": "99",
+    "text": "The speaker sounds better than I expected.",
+    "true_label": "positive",
+    "predicted_label": "positive",
+    "correct": true
+  },
+  {
+    "id": "100",
+    "text": "Zero stars if I could, this vacuum cleaner is utterly useless.",
+    "true_label": "very_negative",
+    "predicted_label": "very_negative",
+    "correct": true
+  }
+]

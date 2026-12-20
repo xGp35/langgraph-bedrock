@@ -1,0 +1,101 @@
+id,text,label,label_id
+1,"Absolutely love this product, it exceeded every expectation!",very_positive,4
+2,"The shoes look nice but they started hurting after an hour of walking.",negative,1
+3,"The package arrived on Tuesday as scheduled.",neutral,2
+4,"Absolutely the worst purchase I have ever made, it broke within an hour.",very_negative,0
+5,"Good value for the price, I am happy with it.",positive,3
+6,"The phone comes in black, white and blue.",neutral,2
+7,"The hotel room was filthy and the staff were rude, never staying here again.",very_negative,0
+8,"The staff were friendly and the room was clean.",positive,3
+9,"Service was slow and the pasta was a bit too salty.",negative,1
+10,"Best meal I have had in years, every dish was perfect.",very_positive,4
+11,"Nice movie with a few genuinely funny moments.",positive,3
+12,"A masterpiece of a film, I was moved to tears.",very_positive,4
+13,"Horrible movie, I walked out halfway through and want my money back.",very_negative,0
+14,"I ordered the medium size.",neutral,2
+15,"The movie had a good cast but the plot dragged on.",negative,1
+16,"Battery life is shorter than advertised, which is disappointing.",negative,1
+17,"The restaurant opens at 11 am on weekdays.",neutral,2
+18,"Incredible customer service, they went above and beyond for me.",very_positive,4
+19,"The app is easy to use and works smoothly.",positive,3
+20,"This app crashes every single time I open it, a complete waste of money.",very_negative,0
+21,"This is hands down the best laptop I have ever owned.",very_positive,4
+22,"The package arrived two days late.",negative,1
+23,"The movie runs for about two hours.",neutral,2
+24,"Disgusting food, cold and stale, and I got sick afterward.",very_negative,0
+25,"Delivery was quick and the packaging was neat.",positive,3
+26,"The store is located next to the train station.",neutral,2
+27,"Customer support hung up on me twice, I am furious.",very_negative,0
+28,"The pizza was tasty and arrived hot.",positive,3
+29,"The coffee was lukewarm and overpriced.",negative,1
+30,"The hotel was stunning and the staff made us feel like royalty.",very_positive,4
+31,"Comfortable shoes, I can wear them all day.",positive,3
+32,"Life-changing course, I landed a new job thanks to it!",very_positive,4
+33,"Terrible quality, the fabric tore the first time I washed it.",very_negative,0
+34,"I used the product for a week.",neutral,2
+35,"I expected more features for this price.",negative,1
+36,"The instructions were confusing and assembly took far too long.",negative,1
+37,"The software update was released yesterday.",neutral,2
+38,"Flawless experience from ordering to delivery, highly recommend!",very_positive,4
+39,"The battery lasts longer than my old phone.",positive,3
+40,"The flight was delayed nine hours and they lost my luggage, a total nightmare.",very_negative,0
+41,"I am obsessed with this jacket, it is perfect in every way.",very_positive,4
+42,"The room was smaller than it looked in the photos.",negative,1
+43,"The hotel offers both single and double rooms.",neutral,2
+44,"I regret ever signing up for this service, it is a scam.",very_negative,0
+45,"Helpful customer service resolved my issue quickly.",positive,3
+46,"The book has twelve chapters.",neutral,2
+47,"The worst concert of my life, the sound was unbearable.",very_negative,0
+48,"The course explained the basics clearly.",positive,3
+49,"Not very comfortable, the cushions flatten quickly.",negative,1
+50,"The concert was magical, easily the best night of my year.",very_positive,4
+51,"Pleasant stay, would book again.",positive,3
+52,"Outstanding quality, worth every single penny.",very_positive,4
+53,"Never buying from this brand again, the product arrived smashed and they refused a refund.",very_negative,0
+54,"The meeting has been moved to Thursday afternoon.",neutral,2
+55,"The update made the interface harder to navigate.",negative,1
+56,"The waiter forgot our drinks and we had to ask again.",negative,1
+57,"The laptop weighs around 1.5 kilograms.",neutral,2
+58,"This app has completely transformed how I organize my day, brilliant!",very_positive,4
+59,"The keyboard feels solid and responsive.",positive,3
+60,"This laptop overheats constantly and the battery died in a month, absolute junk.",very_negative,0
+61,"Wonderful book, I could not put it down and want to read it again.",very_positive,4
+62,"Sound quality is muddy at higher volumes.",negative,1
+63,"The bus route was changed last month.",neutral,2
+64,"The delivery driver threw my package over the fence and it was ruined.",very_negative,0
+65,"A nice little cafe with good coffee.",positive,3
+66,"It is an average blender that does what it says.",neutral,2
+67,"An insult to readers, this book is boring, badly written and full of errors.",very_negative,0
+68,"The new update fixed most of the bugs.",positive,3
+69,"The course content felt outdated and repetitive.",negative,1
+70,"Phenomenal headphones, the sound is crystal clear and rich.",very_positive,4
+71,"Setup was simple and took only a few minutes.",positive,3
+72,"Our honeymoon trip was pure perfection, thank you so much!",very_positive,4
+73,"The gym is dirty, overcrowded and half the machines are broken, avoid at all costs.",very_negative,0
+74,"The jacket is made of polyester.",neutral,2
+75,"Shipping costs were higher than I expected.",negative,1
+76,"The paint started peeling after a few months.",negative,1
+77,"The flight had one stopover in Dubai.",neutral,2
+78,"The best haircut I have ever had, I feel amazing.",very_positive,4
+79,"The jacket keeps me warm on cold mornings.",positive,3
+80,"My car came back from the repair shop in worse shape than before, unacceptable.",very_negative,0
+81,"Ten out of ten, this game is a joy from start to finish.",very_positive,4
+82,"The show lost its charm in the second season.",negative,1
+83,"The app is available on Android and iOS.",neutral,2
+84,"The game is unplayable, full of bugs and greedy microtransactions.",very_negative,0
+85,"Enjoyable read with interesting characters.",positive,3
+86,"I received the invoice by email.",neutral,2
+87,"Worst haircut ever, I had to hide under a hat for weeks.",very_negative,0
+88,"The tour guide was knowledgeable and friendly.",positive,3
+89,"Checkout took forever because only one register was open.",negative,1
+90,"Superb coffee and a beautiful atmosphere, my new favorite spot!",very_positive,4
+91,"Fair prices and a decent selection.",positive,3
+92,"I cannot recommend this mechanic enough, honest, fast and brilliant.",very_positive,4
+93,"The landlord ignored the leak for months and mold took over the apartment.",very_negative,0
+94,"The museum is closed on Mondays.",neutral,2
+95,"The charger cable feels flimsy.",negative,1
+96,"I was a little let down by the ending of the novel.",negative,1
+97,"The headphones come with a carrying case and a USB-C cable.",neutral,2
+98,"Exceptional teacher, my daughter now loves maths.",very_positive,4
+99,"The speaker sounds better than I expected.",positive,3
+100,"Zero stars if I could, this vacuum cleaner is utterly useless.",very_negative,0
